@@ -1,0 +1,391 @@
+2026-06-14 22:16:39,591 - INFO - Using TgCrypto
+2026-06-14 22:16:40,121 - INFO - Запуск Worker: группа=Gesundheitsberufe_AUT_TIROL, аккаунт=@Val456_va
+2026-06-14 22:16:41,381 - INFO - Connecting...
+2026-06-14 22:16:41,417 - INFO - Connected! Production DC4 - IPv4
+2026-06-14 22:16:41,419 - INFO - NetworkTask started
+2026-06-14 22:16:41,558 - INFO - Session initialized: Layer 220
+2026-06-14 22:16:41,558 - INFO - Device: CPython 3.14.3 - Pyrogram 2.3.69
+2026-06-14 22:16:41,558 - INFO - System: Windows 10 (en)
+2026-06-14 22:16:41,558 - INFO - Session started
+2026-06-14 22:16:41,560 - INFO - PingTask started
+2026-06-14 22:16:42,395 - INFO - Started 16 HandlerTasks
+2026-06-14 22:16:42,740 - INFO - Stopped 16 HandlerTasks
+2026-06-14 22:16:42,740 - INFO - PingTask stopped
+2026-06-14 22:16:42,741 - INFO - NetworkTask stopped
+2026-06-14 22:16:42,741 - INFO - Disconnected
+2026-06-14 22:16:42,741 - INFO - Session stopped
+2026-06-14 22:17:24,260 - WARNING - Прерывание через Ctrl+C
+2026-06-14 22:17:24,261 - INFO - Процесс завершён.
+2026-06-17 21:22:30,605 - INFO - Using TgCrypto
+2026-06-17 21:22:31,179 - INFO - Запуск Worker: группа=alco_g, аккаунт=@Val456_va
+2026-06-17 21:22:32,047 - INFO - Connecting...
+2026-06-17 21:22:32,082 - INFO - Connected! Production DC4 - IPv4
+2026-06-17 21:22:32,083 - INFO - NetworkTask started
+2026-06-17 21:22:32,206 - INFO - Session initialized: Layer 220
+2026-06-17 21:22:32,206 - INFO - Device: CPython 3.14.3 - Pyrogram 2.3.69
+2026-06-17 21:22:32,206 - INFO - System: Windows 10 (en)
+2026-06-17 21:22:32,206 - INFO - Session started
+2026-06-17 21:22:32,208 - INFO - PingTask started
+2026-06-17 21:22:33,599 - INFO - Started 16 HandlerTasks
+2026-06-17 21:22:34,404 - INFO - Stopped 16 HandlerTasks
+2026-06-17 21:22:34,404 - INFO - PingTask stopped
+2026-06-17 21:22:34,404 - INFO - NetworkTask stopped
+2026-06-17 21:22:34,404 - INFO - Disconnected
+2026-06-17 21:22:34,404 - INFO - Session stopped
+2026-06-17 21:22:45,111 - WARNING - Прерывание через Ctrl+C
+2026-06-17 21:22:45,112 - INFO - Процесс завершён.
+2026-06-17 22:02:14,348 - INFO - Using TgCrypto
+2026-06-17 22:02:14,729 - INFO - Запуск Worker: группа=alco_g, аккаунт=@Val456_va
+2026-06-17 22:02:17,571 - WARNING - Прерывание через Ctrl+C
+2026-06-17 22:02:17,573 - INFO - Процесс завершён.
+2026-06-17 22:03:24,104 - INFO - Using TgCrypto
+2026-06-17 22:03:24,487 - INFO - Запуск Worker: группа=alco_g, аккаунт=@Val456_va
+2026-06-17 22:03:25,301 - INFO - Connecting...
+2026-06-17 22:03:25,335 - INFO - Connected! Production DC4 - IPv4
+2026-06-17 22:03:25,336 - INFO - NetworkTask started
+2026-06-17 22:03:25,475 - INFO - Session initialized: Layer 220
+2026-06-17 22:03:25,476 - INFO - Device: CPython 3.14.3 - Pyrogram 2.3.69
+2026-06-17 22:03:25,476 - INFO - System: Windows 10 (en)
+2026-06-17 22:03:25,476 - INFO - Session started
+2026-06-17 22:03:25,478 - INFO - PingTask started
+2026-06-17 22:03:27,273 - INFO - Started 16 HandlerTasks
+2026-06-17 22:03:28,060 - INFO - Stopped 16 HandlerTasks
+2026-06-17 22:03:28,061 - INFO - PingTask stopped
+2026-06-17 22:03:28,061 - INFO - NetworkTask stopped
+2026-06-17 22:03:28,061 - INFO - Disconnected
+2026-06-17 22:03:28,061 - INFO - Session stopped
+2026-06-17 22:03:32,019 - WARNING - Прерывание через Ctrl+C
+2026-06-17 22:03:32,019 - INFO - Процесс завершён.
+2026-06-17 23:03:11,776 - INFO - Using TgCrypto
+2026-06-17 23:03:12,175 - INFO - Запуск Worker: группа=Gesundheitsberufe_AUT_TIROL, аккаунт=@Val456_va
+2026-06-17 23:03:12,989 - INFO - Connecting...
+2026-06-17 23:03:13,031 - INFO - Connected! Production DC4 - IPv4
+2026-06-17 23:03:13,032 - INFO - NetworkTask started
+2026-06-17 23:03:13,172 - INFO - Session initialized: Layer 220
+2026-06-17 23:03:13,172 - INFO - Device: CPython 3.14.3 - Pyrogram 2.3.69
+2026-06-17 23:03:13,172 - INFO - System: Windows 10 (en)
+2026-06-17 23:03:13,172 - INFO - Session started
+2026-06-17 23:03:13,174 - INFO - PingTask started
+2026-06-17 23:03:14,473 - INFO - Started 16 HandlerTasks
+2026-06-17 23:03:33,071 - INFO - NetworkTask stopped
+2026-06-17 23:03:33,071 - INFO - Stopped 16 HandlerTasks
+2026-06-17 23:03:33,071 - INFO - PingTask stopped
+2026-06-17 23:03:33,071 - INFO - Disconnected
+2026-06-17 23:03:33,071 - INFO - Session stopped
+2026-06-17 23:03:33,072 - INFO - Disconnected
+2026-06-17 23:03:33,072 - INFO - Session stopped
+2026-06-17 23:03:33,072 - INFO - Connecting...
+2026-06-17 23:03:33,072 - WARNING - Прерывание через Ctrl+C
+2026-06-17 23:03:33,072 - INFO - Процесс завершён.
+2026-06-17 23:03:33,152 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-30' coro=<Session.restart() running at C:\Users\daffy\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pyrogram\session\session.py:190> wait_for=<_OverlappedFuture cancelled>>
+2026-06-17 23:04:01,006 - INFO - Using TgCrypto
+2026-06-17 23:04:01,414 - INFO - Запуск Worker: группа=alco_g, аккаунт=@Val456_va
+2026-06-17 23:04:02,214 - INFO - Connecting...
+2026-06-17 23:04:02,251 - INFO - Connected! Production DC4 - IPv4
+2026-06-17 23:04:02,252 - INFO - NetworkTask started
+2026-06-17 23:04:02,402 - INFO - Session initialized: Layer 220
+2026-06-17 23:04:02,402 - INFO - Device: CPython 3.14.3 - Pyrogram 2.3.69
+2026-06-17 23:04:02,402 - INFO - System: Windows 10 (en)
+2026-06-17 23:04:02,402 - INFO - Session started
+2026-06-17 23:04:02,404 - INFO - PingTask started
+2026-06-17 23:04:02,606 - INFO - Started 16 HandlerTasks
+2026-06-17 23:08:03,496 - INFO - NetworkTask stopped
+2026-06-17 23:08:03,497 - INFO - PingTask stopped
+2026-06-17 23:08:03,497 - INFO - Disconnected
+2026-06-17 23:08:03,497 - INFO - Session stopped
+2026-06-17 23:08:03,497 - INFO - Connecting...
+2026-06-17 23:08:03,542 - INFO - Connected! Production DC4 - IPv4
+2026-06-17 23:08:03,542 - INFO - NetworkTask started
+2026-06-17 23:08:05,493 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:08:05,494 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:08:05,494 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:08:05,494 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:08:05,797 - INFO - Send exception: ConnectionResetError Connection lost
+2026-06-17 23:08:05,797 - INFO - NetworkTask stopped
+2026-06-17 23:08:05,797 - INFO - Disconnected
+2026-06-17 23:08:05,797 - INFO - Disconnected
+2026-06-17 23:08:05,797 - INFO - Disconnected
+2026-06-17 23:08:05,797 - INFO - Disconnected
+2026-06-17 23:08:05,798 - INFO - Send exception: ConnectionResetError Connection lost
+2026-06-17 23:08:05,798 - INFO - Disconnected
+2026-06-17 23:08:05,798 - INFO - Session stopped
+2026-06-17 23:08:05,798 - INFO - Connecting...
+2026-06-17 23:08:05,811 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:08:05,811 - INFO - Disconnected
+2026-06-17 23:08:05,811 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:08:05,811 - INFO - Disconnected
+2026-06-17 23:08:07,453 - INFO - Connected! Production DC4 - IPv4
+2026-06-17 23:08:07,454 - INFO - NetworkTask started
+2026-06-17 23:08:07,493 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:08:07,493 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:08:07,494 - INFO - NetworkTask stopped
+2026-06-17 23:08:07,494 - INFO - Disconnected
+2026-06-17 23:08:07,494 - INFO - Disconnected
+2026-06-17 23:08:07,494 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:08:07,495 - INFO - Disconnected
+2026-06-17 23:08:07,495 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:08:07,495 - INFO - Disconnected
+2026-06-17 23:08:07,495 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:08:07,496 - INFO - Disconnected
+2026-06-17 23:08:07,496 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:08:07,496 - INFO - Disconnected
+2026-06-17 23:08:07,496 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:08:07,497 - INFO - Disconnected
+2026-06-17 23:08:07,497 - INFO - Discarding packet: The msg_id is equal to any of the stored values
+2026-06-17 23:08:07,497 - INFO - Disconnected
+2026-06-17 23:08:07,497 - INFO - Discarding packet: The msg_id is equal to any of the stored values
+2026-06-17 23:08:07,497 - INFO - Disconnected
+2026-06-17 23:08:07,497 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:08:07,497 - INFO - Disconnected
+2026-06-17 23:08:07,498 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:08:07,498 - INFO - Disconnected
+2026-06-17 23:08:07,498 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:08:07,498 - INFO - Disconnected
+2026-06-17 23:08:09,459 - INFO - Disconnected
+2026-06-17 23:08:09,460 - INFO - Session stopped
+2026-06-17 23:08:09,460 - INFO - Connecting...
+2026-06-17 23:08:09,490 - INFO - Connected! Production DC4 - IPv4
+2026-06-17 23:08:09,490 - INFO - NetworkTask started
+2026-06-17 23:08:13,371 - INFO - Session initialized: Layer 220
+2026-06-17 23:08:13,371 - INFO - Device: CPython 3.14.3 - Pyrogram 2.3.69
+2026-06-17 23:08:13,371 - INFO - System: Windows 10 (en)
+2026-06-17 23:08:13,371 - INFO - Session started
+2026-06-17 23:08:13,371 - INFO - PingTask started
+2026-06-17 23:11:14,939 - INFO - NetworkTask stopped
+2026-06-17 23:11:14,939 - INFO - PingTask stopped
+2026-06-17 23:11:14,940 - INFO - Disconnected
+2026-06-17 23:11:14,940 - INFO - Session stopped
+2026-06-17 23:11:14,940 - INFO - Connecting...
+2026-06-17 23:11:14,981 - INFO - Connected! Production DC4 - IPv4
+2026-06-17 23:11:14,982 - INFO - NetworkTask started
+2026-06-17 23:11:17,386 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:11:17,724 - INFO - Send exception: ConnectionResetError Connection lost
+2026-06-17 23:11:17,724 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:11:17,724 - INFO - Disconnected
+2026-06-17 23:11:17,724 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:11:17,724 - INFO - Disconnected
+2026-06-17 23:11:17,724 - INFO - NetworkTask stopped
+2026-06-17 23:11:17,724 - INFO - Disconnected
+2026-06-17 23:11:17,724 - INFO - Disconnected
+2026-06-17 23:11:17,724 - INFO - Session stopped
+2026-06-17 23:11:17,724 - INFO - Connecting...
+2026-06-17 23:11:18,355 - INFO - Send exception: ConnectionResetError Connection lost
+2026-06-17 23:11:18,468 - INFO - Connected! Production DC4 - IPv4
+2026-06-17 23:11:18,469 - INFO - NetworkTask started
+2026-06-17 23:11:18,505 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:11:18,506 - INFO - NetworkTask stopped
+2026-06-17 23:11:18,506 - INFO - Disconnected
+2026-06-17 23:11:18,507 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:11:18,507 - INFO - Disconnected
+2026-06-17 23:11:18,664 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:11:18,664 - INFO - Disconnected
+2026-06-17 23:11:18,664 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:11:18,664 - INFO - Disconnected
+2026-06-17 23:11:18,664 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:11:18,664 - INFO - Disconnected
+2026-06-17 23:11:20,483 - INFO - Disconnected
+2026-06-17 23:11:20,483 - INFO - Session stopped
+2026-06-17 23:11:20,483 - INFO - Connecting...
+2026-06-17 23:11:20,519 - INFO - Connected! Production DC4 - IPv4
+2026-06-17 23:11:20,520 - INFO - NetworkTask started
+2026-06-17 23:11:20,559 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:11:20,716 - INFO - NetworkTask stopped
+2026-06-17 23:11:20,716 - INFO - Disconnected
+2026-06-17 23:11:21,867 - INFO - Send exception: ConnectionResetError Connection lost
+2026-06-17 23:11:21,868 - INFO - Send exception: ConnectionResetError Connection lost
+2026-06-17 23:11:21,868 - INFO - Disconnected
+2026-06-17 23:11:21,868 - INFO - Session stopped
+2026-06-17 23:11:21,868 - INFO - Connecting...
+2026-06-17 23:11:21,909 - INFO - Connected! Production DC4 - IPv4
+2026-06-17 23:11:21,910 - INFO - NetworkTask started
+2026-06-17 23:11:21,953 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:11:21,954 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:11:21,954 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:11:21,954 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:11:21,954 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:11:21,954 - INFO - Disconnected
+2026-06-17 23:11:21,954 - INFO - NetworkTask stopped
+2026-06-17 23:11:21,954 - INFO - Disconnected
+2026-06-17 23:11:21,954 - INFO - Disconnected
+2026-06-17 23:11:21,954 - INFO - Disconnected
+2026-06-17 23:11:21,954 - INFO - Disconnected
+2026-06-17 23:11:23,960 - INFO - Disconnected
+2026-06-17 23:11:23,961 - INFO - Session stopped
+2026-06-17 23:11:23,961 - INFO - Connecting...
+2026-06-17 23:11:23,999 - INFO - Connected! Production DC4 - IPv4
+2026-06-17 23:11:24,000 - INFO - NetworkTask started
+2026-06-17 23:11:24,225 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:11:24,225 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:11:24,225 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:11:24,225 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:11:24,227 - INFO - NetworkTask stopped
+2026-06-17 23:11:24,227 - INFO - Disconnected
+2026-06-17 23:11:24,227 - INFO - Disconnected
+2026-06-17 23:11:24,227 - INFO - Disconnected
+2026-06-17 23:11:24,227 - INFO - Disconnected
+2026-06-17 23:11:24,227 - INFO - Send exception: ConnectionResetError Connection lost
+2026-06-17 23:11:24,228 - INFO - Send exception: ConnectionResetError Connection lost
+2026-06-17 23:11:24,228 - INFO - Disconnected
+2026-06-17 23:11:24,228 - INFO - Session stopped
+2026-06-17 23:11:24,228 - INFO - Connecting...
+2026-06-17 23:11:24,259 - INFO - Connected! Production DC4 - IPv4
+2026-06-17 23:11:24,260 - INFO - NetworkTask started
+2026-06-17 23:11:24,670 - INFO - Session initialized: Layer 220
+2026-06-17 23:11:24,670 - INFO - Device: CPython 3.14.3 - Pyrogram 2.3.69
+2026-06-17 23:11:24,670 - INFO - System: Windows 10 (en)
+2026-06-17 23:11:24,670 - INFO - Session started
+2026-06-17 23:11:24,670 - INFO - PingTask started
+2026-06-17 23:12:26,500 - INFO - NetworkTask stopped
+2026-06-17 23:12:26,500 - INFO - PingTask stopped
+2026-06-17 23:12:26,500 - INFO - Disconnected
+2026-06-17 23:12:26,500 - INFO - Session stopped
+2026-06-17 23:12:26,500 - INFO - Connecting...
+2026-06-17 23:12:26,540 - INFO - Connected! Production DC4 - IPv4
+2026-06-17 23:12:26,540 - INFO - NetworkTask started
+2026-06-17 23:12:26,580 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:12:26,580 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:12:27,493 - INFO - NetworkTask stopped
+2026-06-17 23:12:27,493 - INFO - Disconnected
+2026-06-17 23:12:27,493 - INFO - Disconnected
+2026-06-17 23:12:27,493 - INFO - Send exception: ConnectionResetError Connection lost
+2026-06-17 23:12:27,493 - INFO - Disconnected
+2026-06-17 23:12:27,493 - INFO - Session stopped
+2026-06-17 23:12:27,493 - INFO - Connecting...
+2026-06-17 23:12:27,530 - INFO - Connected! Production DC4 - IPv4
+2026-06-17 23:12:27,530 - INFO - NetworkTask started
+2026-06-17 23:12:27,770 - INFO - Session initialized: Layer 220
+2026-06-17 23:12:27,770 - INFO - Device: CPython 3.14.3 - Pyrogram 2.3.69
+2026-06-17 23:12:27,770 - INFO - System: Windows 10 (en)
+2026-06-17 23:12:27,770 - INFO - Session started
+2026-06-17 23:12:27,770 - INFO - PingTask started
+2026-06-17 23:12:46,451 - INFO - NetworkTask stopped
+2026-06-17 23:12:46,452 - INFO - Stopped 16 HandlerTasks
+2026-06-17 23:12:46,452 - INFO - PingTask stopped
+2026-06-17 23:12:46,452 - INFO - Disconnected
+2026-06-17 23:12:46,452 - INFO - Session stopped
+2026-06-17 23:12:46,452 - INFO - Connecting...
+2026-06-17 23:12:46,453 - INFO - Disconnected
+2026-06-17 23:12:46,453 - INFO - Session stopped
+2026-06-17 23:12:46,453 - WARNING - Прерывание через Ctrl+C
+2026-06-17 23:12:46,453 - INFO - Процесс завершён.
+2026-06-17 23:12:46,542 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-249' coro=<Session.restart() running at C:\Users\daffy\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pyrogram\session\session.py:190> wait_for=<_OverlappedFuture cancelled>>
+2026-06-17 23:16:53,372 - INFO - Using TgCrypto
+2026-06-17 23:16:53,772 - INFO - Запуск Worker: группа=alco_g, аккаунт=@Val456_va
+2026-06-17 23:16:54,578 - INFO - Connecting...
+2026-06-17 23:16:54,608 - INFO - Connected! Production DC4 - IPv4
+2026-06-17 23:16:54,609 - INFO - NetworkTask started
+2026-06-17 23:16:54,739 - INFO - Session initialized: Layer 220
+2026-06-17 23:16:54,739 - INFO - Device: CPython 3.14.3 - Pyrogram 2.3.69
+2026-06-17 23:16:54,739 - INFO - System: Windows 10 (en)
+2026-06-17 23:16:54,739 - INFO - Session started
+2026-06-17 23:16:54,742 - INFO - PingTask started
+2026-06-17 23:16:54,941 - INFO - Started 16 HandlerTasks
+2026-06-17 23:18:55,501 - INFO - NetworkTask stopped
+2026-06-17 23:18:55,501 - INFO - PingTask stopped
+2026-06-17 23:18:55,501 - INFO - Disconnected
+2026-06-17 23:18:55,502 - INFO - Session stopped
+2026-06-17 23:18:55,502 - INFO - Connecting...
+2026-06-17 23:18:55,541 - INFO - Connected! Production DC4 - IPv4
+2026-06-17 23:18:55,541 - INFO - NetworkTask started
+2026-06-17 23:18:55,577 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:18:55,862 - INFO - NetworkTask stopped
+2026-06-17 23:18:55,862 - INFO - Disconnected
+2026-06-17 23:18:55,862 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:18:55,862 - INFO - Disconnected
+2026-06-17 23:18:55,862 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:18:55,862 - INFO - Disconnected
+2026-06-17 23:18:55,862 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:18:55,862 - INFO - Disconnected
+2026-06-17 23:18:56,177 - INFO - Send exception: ConnectionResetError Connection lost
+2026-06-17 23:18:56,178 - INFO - Send exception: ConnectionResetError Connection lost
+2026-06-17 23:18:57,555 - INFO - Disconnected
+2026-06-17 23:18:57,556 - INFO - Session stopped
+2026-06-17 23:18:57,556 - INFO - Connecting...
+2026-06-17 23:18:57,588 - INFO - Connected! Production DC4 - IPv4
+2026-06-17 23:18:57,588 - INFO - NetworkTask started
+2026-06-17 23:18:59,088 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:18:59,088 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:18:59,088 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:18:59,089 - INFO - Send exception: ConnectionResetError Connection lost
+2026-06-17 23:18:59,089 - INFO - NetworkTask stopped
+2026-06-17 23:18:59,089 - INFO - Disconnected
+2026-06-17 23:18:59,089 - INFO - Disconnected
+2026-06-17 23:18:59,089 - INFO - Disconnected
+2026-06-17 23:18:59,089 - INFO - Send exception: ConnectionResetError Connection lost
+2026-06-17 23:18:59,089 - INFO - Send exception: ConnectionResetError Connection lost
+2026-06-17 23:18:59,090 - INFO - Send exception: ConnectionResetError Connection lost
+2026-06-17 23:18:59,090 - WARNING - socket.send() raised exception.
+2026-06-17 23:18:59,090 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:18:59,090 - INFO - Disconnected
+2026-06-17 23:18:59,090 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:18:59,091 - INFO - Disconnected
+2026-06-17 23:18:59,092 - INFO - Send exception: ConnectionResetError Connection lost
+2026-06-17 23:18:59,092 - INFO - Disconnected
+2026-06-17 23:18:59,092 - INFO - Session stopped
+2026-06-17 23:18:59,092 - INFO - Connecting...
+2026-06-17 23:18:59,093 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:18:59,093 - INFO - Disconnected
+2026-06-17 23:18:59,744 - INFO - Connected! Production DC4 - IPv4
+2026-06-17 23:18:59,745 - INFO - NetworkTask started
+2026-06-17 23:18:59,784 - INFO - Discarding packet: The msg_id is equal to any of the stored values
+2026-06-17 23:18:59,784 - INFO - Discarding packet: The msg_id is equal to any of the stored values
+2026-06-17 23:18:59,784 - INFO - Discarding packet: The msg_id is lower than all the stored values
+2026-06-17 23:18:59,785 - INFO - NetworkTask stopped
+2026-06-17 23:18:59,785 - INFO - Disconnected
+2026-06-17 23:18:59,785 - INFO - Disconnected
+2026-06-17 23:18:59,785 - INFO - Disconnected
+2026-06-17 23:19:01,625 - INFO - Send exception: ConnectionResetError Connection lost
+2026-06-17 23:19:01,626 - INFO - Send exception: ConnectionResetError Connection lost
+2026-06-17 23:19:01,626 - INFO - Send exception: ConnectionResetError Connection lost
+2026-06-17 23:19:01,626 - INFO - Disconnected
+2026-06-17 23:19:01,626 - INFO - Session stopped
+2026-06-17 23:19:01,626 - INFO - Connecting...
+2026-06-17 23:19:01,626 - INFO - Send exception: ConnectionResetError Connection lost
+2026-06-17 23:19:01,658 - INFO - Connected! Production DC4 - IPv4
+2026-06-17 23:19:01,658 - INFO - NetworkTask started
+2026-06-17 23:19:04,410 - INFO - NetworkTask stopped
+2026-06-17 23:19:04,411 - INFO - Disconnected
+2026-06-17 23:19:04,411 - INFO - Session stopped
+2026-06-17 23:19:04,411 - INFO - Connecting...
+2026-06-17 23:19:04,448 - INFO - Connected! Production DC4 - IPv4
+2026-06-17 23:19:04,448 - INFO - NetworkTask started
+2026-06-17 23:19:04,588 - INFO - Session initialized: Layer 220
+2026-06-17 23:19:04,589 - INFO - Device: CPython 3.14.3 - Pyrogram 2.3.69
+2026-06-17 23:19:04,589 - INFO - System: Windows 10 (en)
+2026-06-17 23:19:04,589 - INFO - Session started
+2026-06-17 23:19:04,589 - INFO - PingTask started
+2026-06-17 23:21:07,493 - INFO - [1] Retrying "channels.GetMessages" due to: Request timed out
+2026-06-17 23:25:13,702 - INFO - NetworkTask stopped
+2026-06-17 23:25:13,702 - INFO - Stopped 16 HandlerTasks
+2026-06-17 23:25:13,703 - INFO - PingTask stopped
+2026-06-17 23:25:13,703 - INFO - Disconnected
+2026-06-17 23:25:13,703 - INFO - Session stopped
+2026-06-17 23:25:13,703 - INFO - Connecting...
+2026-06-17 23:25:13,704 - INFO - Disconnected
+2026-06-17 23:25:13,704 - INFO - Session stopped
+2026-06-17 23:25:13,717 - INFO - Завершено: processed=3, remaining=156
+2026-06-17 23:25:13,717 - INFO - Процесс завершён.
+2026-06-17 23:25:13,807 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-196' coro=<Session.restart() running at C:\Users\daffy\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pyrogram\session\session.py:190> wait_for=<_OverlappedFuture cancelled>>
+2026-06-20 10:43:24,482 - INFO - Using TgCrypto
+2026-06-20 10:43:27,140 - INFO - Connecting...
+2026-06-20 10:43:27,236 - INFO - Connected! Production DC4 - IPv4
+2026-06-20 10:43:27,274 - INFO - NetworkTask started
+2026-06-20 10:43:27,775 - INFO - Session initialized: Layer 220
+2026-06-20 10:43:27,775 - INFO - Device: CPython 3.14.3 - Pyrogram 2.3.69
+2026-06-20 10:43:27,775 - INFO - System: Windows 10 (en)
+2026-06-20 10:43:27,775 - INFO - Session started
+2026-06-20 10:43:27,778 - INFO - PingTask started
+2026-06-20 10:43:28,215 - INFO - Started 16 HandlerTasks
+2026-06-20 10:43:40,449 - INFO - NetworkTask stopped
+2026-06-20 10:43:40,449 - INFO - Stopped 16 HandlerTasks
+2026-06-20 10:43:40,450 - INFO - PingTask stopped
+2026-06-20 10:43:40,450 - INFO - Disconnected
+2026-06-20 10:43:40,450 - INFO - Session stopped
+2026-06-20 10:43:40,450 - INFO - Connecting...
+2026-06-20 10:43:40,450 - INFO - Disconnected
+2026-06-20 10:43:40,451 - INFO - Session stopped
+2026-06-20 10:43:40,535 - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-40' coro=<Session.restart() running at C:\Users\daffy\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pyrogram\session\session.py:190> wait_for=<_OverlappedFuture cancelled>>

@@ -1,0 +1,96 @@
+2026-06-14 22:14:49,379 - INFO - Using TgCrypto
+2026-06-14 22:14:49,899 - INFO - Запуск Collector: группа=alco_g, аккаунт=@Val456_va
+2026-06-14 22:14:51,407 - INFO - Connecting...
+2026-06-14 22:14:51,631 - INFO - Connected! Production DC4 - IPv4
+2026-06-14 22:14:51,633 - INFO - NetworkTask started
+2026-06-14 22:14:51,830 - INFO - Session initialized: Layer 220
+2026-06-14 22:14:51,830 - INFO - Device: CPython 3.14.3 - Pyrogram 2.3.69
+2026-06-14 22:14:51,830 - INFO - System: Windows 10 (en)
+2026-06-14 22:14:51,830 - INFO - Session started
+2026-06-14 22:14:51,832 - INFO - PingTask started
+2026-06-14 22:14:52,132 - INFO - Started 16 HandlerTasks
+2026-06-14 22:14:52,651 - INFO - Stopped 16 HandlerTasks
+2026-06-14 22:14:52,653 - INFO - PingTask stopped
+2026-06-14 22:14:52,653 - INFO - NetworkTask stopped
+2026-06-14 22:14:52,653 - INFO - Disconnected
+2026-06-14 22:14:52,653 - INFO - Session stopped
+2026-06-14 22:14:52,653 - INFO - Завершено: добавлено=162
+2026-06-14 22:14:52,654 - INFO - Collector процесс завершён.
+2026-06-14 22:15:26,658 - INFO - Using TgCrypto
+2026-06-14 22:15:27,745 - INFO - Запуск Collector: группа=alco_g, аккаунт=@Val456_va
+2026-06-14 22:15:28,661 - INFO - Connecting...
+2026-06-14 22:15:28,697 - INFO - Connected! Production DC4 - IPv4
+2026-06-14 22:15:28,698 - INFO - NetworkTask started
+2026-06-14 22:15:28,828 - INFO - Session initialized: Layer 220
+2026-06-14 22:15:28,829 - INFO - Device: CPython 3.14.3 - Pyrogram 2.3.69
+2026-06-14 22:15:28,829 - INFO - System: Windows 10 (en)
+2026-06-14 22:15:28,829 - INFO - Session started
+2026-06-14 22:15:28,831 - INFO - PingTask started
+2026-06-14 22:15:30,168 - INFO - Started 16 HandlerTasks
+2026-06-14 22:15:47,809 - INFO - Stopped 16 HandlerTasks
+2026-06-14 22:15:47,809 - INFO - PingTask stopped
+2026-06-14 22:15:47,809 - INFO - NetworkTask stopped
+2026-06-14 22:15:47,809 - INFO - Disconnected
+2026-06-14 22:15:47,809 - INFO - Session stopped
+2026-06-14 22:15:47,810 - INFO - Завершено: добавлено=162
+2026-06-14 22:15:47,810 - INFO - Collector процесс завершён.
+2026-06-17 21:00:30,886 - INFO - Using TgCrypto
+2026-06-17 21:00:33,481 - INFO - Connecting...
+2026-06-17 21:00:33,552 - INFO - Connected! Production DC4 - IPv4
+2026-06-17 21:00:33,553 - INFO - NetworkTask started
+2026-06-17 21:00:33,788 - INFO - Session initialized: Layer 220
+2026-06-17 21:00:33,788 - INFO - Device: CPython 3.14.3 - Pyrogram 2.3.69
+2026-06-17 21:00:33,788 - INFO - System: Windows 10 (en)
+2026-06-17 21:00:33,788 - INFO - Session started
+2026-06-17 21:00:33,790 - INFO - PingTask started
+2026-06-17 21:00:34,047 - INFO - Started 16 HandlerTasks
+2026-06-17 21:00:36,482 - INFO - Stopped 16 HandlerTasks
+2026-06-17 21:00:36,482 - INFO - PingTask stopped
+2026-06-17 21:00:36,482 - INFO - NetworkTask stopped
+2026-06-17 21:00:36,483 - INFO - Disconnected
+2026-06-17 21:00:36,483 - INFO - Session stopped
+2026-06-17 21:00:39,146 - INFO - Using TgCrypto
+2026-06-17 21:00:40,569 - INFO - Connecting...
+2026-06-17 21:00:40,609 - INFO - Connected! Production DC4 - IPv4
+2026-06-17 21:00:40,609 - INFO - NetworkTask started
+2026-06-17 21:00:40,739 - INFO - Session initialized: Layer 220
+2026-06-17 21:00:40,739 - INFO - Device: CPython 3.14.3 - Pyrogram 2.3.69
+2026-06-17 21:00:40,739 - INFO - System: Windows 10 (en)
+2026-06-17 21:00:40,739 - INFO - Session started
+2026-06-17 21:00:40,741 - INFO - PingTask started
+2026-06-17 21:00:42,130 - INFO - Started 16 HandlerTasks
+2026-06-17 21:00:43,263 - INFO - Stopped 16 HandlerTasks
+2026-06-17 21:00:43,263 - INFO - PingTask stopped
+2026-06-17 21:00:43,263 - INFO - NetworkTask stopped
+2026-06-17 21:00:43,263 - INFO - Disconnected
+2026-06-17 21:00:43,263 - INFO - Session stopped
+2026-06-17 21:16:30,693 - INFO - Using TgCrypto
+2026-06-17 21:16:31,909 - INFO - Connecting...
+2026-06-17 21:16:31,945 - INFO - Connected! Production DC4 - IPv4
+2026-06-17 21:16:31,946 - INFO - NetworkTask started
+2026-06-17 21:16:32,086 - INFO - Session initialized: Layer 220
+2026-06-17 21:16:32,086 - INFO - Device: CPython 3.14.3 - Pyrogram 2.3.69
+2026-06-17 21:16:32,086 - INFO - System: Windows 10 (en)
+2026-06-17 21:16:32,086 - INFO - Session started
+2026-06-17 21:16:32,088 - INFO - PingTask started
+2026-06-17 21:16:32,754 - INFO - Started 16 HandlerTasks
+2026-06-17 21:16:33,559 - INFO - Stopped 16 HandlerTasks
+2026-06-17 21:16:33,560 - INFO - PingTask stopped
+2026-06-17 21:16:33,560 - INFO - NetworkTask stopped
+2026-06-17 21:16:33,560 - INFO - Disconnected
+2026-06-17 21:16:33,560 - INFO - Session stopped
+2026-06-20 10:44:06,122 - INFO - Using TgCrypto
+2026-06-20 10:44:07,412 - INFO - Connecting...
+2026-06-20 10:44:07,574 - INFO - Connected! Production DC4 - IPv4
+2026-06-20 10:44:07,574 - INFO - NetworkTask started
+2026-06-20 10:44:07,879 - INFO - Session initialized: Layer 220
+2026-06-20 10:44:07,879 - INFO - Device: CPython 3.14.3 - Pyrogram 2.3.69
+2026-06-20 10:44:07,879 - INFO - System: Windows 10 (en)
+2026-06-20 10:44:07,879 - INFO - Session started
+2026-06-20 10:44:07,881 - INFO - PingTask started
+2026-06-20 10:44:08,147 - INFO - Started 16 HandlerTasks
+2026-06-20 10:44:08,717 - INFO - Stopped 16 HandlerTasks
+2026-06-20 10:44:08,717 - INFO - PingTask stopped
+2026-06-20 10:44:08,717 - INFO - NetworkTask stopped
+2026-06-20 10:44:08,717 - INFO - Disconnected
+2026-06-20 10:44:08,717 - INFO - Session stopped

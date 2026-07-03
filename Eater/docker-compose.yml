@@ -1,0 +1,12 @@
+services:
+  eater:
+    build: .
+    container_name: eater_app
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./databases:/app/databases
+      - ./logs:/app/logs
+      - ./sessions:/app/sessions
+      - ./config:/app/config
+    restart: unless-stopped
